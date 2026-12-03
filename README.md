@@ -84,7 +84,7 @@
 
 ### 国内平台：下载技能包上传
 
-1. 下载 **[buffett.zip（国内加速）](https://cdn.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip)**，或从 [GitHub Release](https://github.com/yunasuka/talk-with-buffett/releases/latest/download/buffett.zip) 下载
+1. 下载 **[buffett.zip（国内加速）](https://gcore.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip)**，或从 [GitHub Release](https://github.com/yunasuka/talk-with-buffett/releases/latest/download/buffett.zip) 下载
 2. 在你用的工具里上传：
 
 | 平台 | 在哪上传 |

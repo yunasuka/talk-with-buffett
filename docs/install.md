@@ -9,8 +9,11 @@
 
 | 下载方式 | 链接 |
 |---|---|
-| 国内加速（推荐） | https://cdn.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip |
+| 国内镜像（推荐） | https://gcore.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip |
+| 国内镜像（备用） | https://fastly.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip |
 | GitHub Release | https://github.com/yunasuka/talk-with-buffett/releases/latest/download/buffett.zip |
+
+一个打不开就换下一个。
 
 注意：
 - 下载的是 **`buffett.zip`**，不是 GitHub 页面上绿色 Code 按钮里的源码压缩包（那个包外面多套了几层目录，平台识别不了）
