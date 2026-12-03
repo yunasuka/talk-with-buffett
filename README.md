@@ -3,7 +3,7 @@
 <h3 align="center">和巴菲特聊聊你的股票，也聊聊你的人生</h3>
 
 <p align="center">
-开源 AI 技能包 · 支持 Claude Code / Codex · 美股 · A 股 · 港股 · 免费数据源，无需 API Key
+开源 AI 技能包 · 支持 WorkBuddy / 豆包 / Trae / CodeBuddy / Qoder / Kimi / Claude Code / Codex<br>美股 · A 股 · 港股 · 免费数据源，无需 API Key
 </p>
 
 ---
@@ -80,16 +80,42 @@
 
 ## 安装
 
+支持 **WorkBuddy、豆包、Trae、CodeBuddy、Qoder、通义灵码、Kimi、扣子、Qwen Code**，以及 **Claude Code、Codex、Cursor、Gemini CLI** 等。
+
+### 国内平台：下载技能包上传
+
+1. 下载 **[buffett.zip（国内加速）](https://cdn.jsdelivr.net/gh/yunasuka/talk-with-buffett@main/dist/buffett.zip)**，或从 [GitHub Release](https://github.com/yunasuka/talk-with-buffett/releases/latest/download/buffett.zip) 下载
+2. 在你用的工具里上传：
+
+| 平台 | 在哪上传 |
+|---|---|
+| 腾讯 WorkBuddy | 专家 · 技能 · 连接器 → 添加技能 → 上传技能 |
+| 豆包电脑版 | 「工作」模式 → 插件 · 技能 · 伙伴 → 技能 → + 添加 → 上传技能（运行环境选「本地电脑」） |
+| 字节 Trae | 设置 → 技能与命令 → 新建技能 → 上传 zip |
+| 腾讯 CodeBuddy | 设置页右上角「导入 Skill」 |
+| 阿里 Qoder | Extensions → Skills → Add Skills → Upload Skill |
+| Kimi Work / 扣子 | 技能页上传 zip |
+
+要下载的是 `buffett.zip`，不是 GitHub 绿色 Code 按钮里的源码包。每个平台的详细步骤、放目录的方法、常见问题见 **[安装指南](docs/install.md)**。
+
+### 命令行：一条命令装给多个工具
+
+```bash
+npx skills add yunasuka/talk-with-buffett --skill buffett -g -a trae-cn -a codebuddy -a qwen-code
+```
+
+`-a` 换成你用的工具：`trae` `trae-cn` `codebuddy` `qoder` `lingma` `qwen-code` `kimi-code-cli` `zcode` `claude-code` `codex` `cursor` `gemini-cli` 等，可以写多个。需要 Node.js 22+。
+
 ### Claude Code
 
-方法一：插件市场（推荐）
+插件市场（推荐）：
 
 ```
 /plugin marketplace add yunasuka/talk-with-buffett
 /plugin install talk-with-buffett@talk-with-buffett
 ```
 
-方法二：手动复制
+或者手动复制：
 
 ```bash
 git clone https://github.com/yunasuka/talk-with-buffett.git
@@ -103,16 +129,9 @@ git clone https://github.com/yunasuka/talk-with-buffett.git
 Copy-Item -Recurse talk-with-buffett\skills\buffett $HOME\.claude\skills\
 ```
 
-### Codex
+### Codex、Cursor、Gemini CLI 等
 
-```bash
-git clone https://github.com/yunasuka/talk-with-buffett.git
-cp -r talk-with-buffett/skills/buffett ~/.codex/skills/
-```
-
-### 其他工具（Cursor、Gemini CLI 等）
-
-把 `skills/buffett` 整个文件夹放到该工具读取 skills 的目录，入口是 `SKILL.md`。
+把 `skills/buffett` 整个文件夹复制到 `~/.agents/skills/`（Windows：`%USERPROFILE%\.agents\skills\`）。这是通用目录，Codex、Cursor、Gemini CLI、Qwen Code、Kimi Code CLI、OpenCode、GitHub Copilot 都会读。
 
 ## 开始聊天
 
@@ -120,7 +139,8 @@ cp -r talk-with-buffett/skills/buffett ~/.codex/skills/
 
 需要的环境：
 - **Python 3.9+**：查数据和算估值的脚本只用标准库，不用装别的
-- **联网搜索**：Claude Code 自带；Codex 要开启 web search
+- **联网搜索**：大多数工具自带；Codex 要开启 web search
+- WorkBuddy 自带 Python；云端运行的平台（Kimi 网页、扣子）可能连不上数据接口，会改用联网搜索
 - **可选** `pip install pypdf`：读 A 股年报 PDF、下载股东信时需要
 
 ## 可选：下载股东信原文
@@ -130,7 +150,7 @@ pip install pypdf
 python ~/.claude/skills/buffett/scripts/fetch_letters.py
 ```
 
-（Codex 把路径换成 `~/.codex/skills/buffett/...`）
+（路径换成你装技能的位置，比如 `~/.agents/skills/buffett/...`）
 
 从伯克希尔官网下载 1977–2024 年巴菲特亲笔的股东信和《股东手册》，转成文本存到 `~/.buffett-letters/`，大约 3 分钟。之后聊到「你哪年信里说过什么」，他会自己去翻原文。2025 财年起的股东信是 Greg Abel 写的，不收。
 
@@ -180,6 +200,8 @@ skills/buffett/
 │   └── search_letters.py     # 在股东信里按关键词找段落
 └── agents/openai.yaml        # Codex 的显示信息
 examples/                     # 实测完整对话
+dist/buffett.zip              # 上传用的技能包（python tools/build_zip.py 生成）
+docs/install.md               # 各平台安装指南
 promo/                        # 宣传图和文案
 ```
 
