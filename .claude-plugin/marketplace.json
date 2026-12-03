@@ -1,0 +1,14 @@
+{
+  "name": "talk-with-buffett",
+  "description": "与沃伦·巴菲特对话的技能包",
+  "owner": {
+    "name": "yunasuka"
+  },
+  "plugins": [
+    {
+      "name": "talk-with-buffett",
+      "source": "./",
+      "description": "与沃伦·巴菲特对话：以巴菲特本人的口吻聊投资和人生，分析股票并给出目标价。"
+    }
+  ]
+}

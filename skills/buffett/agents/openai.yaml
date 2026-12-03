@@ -1,0 +1,4 @@
+interface:
+  display_name: "与巴菲特对话"
+  short_description: "和沃伦·巴菲特聊投资、聊人生，用他的方法分析股票、给出内在价值和目标价"
+  default_prompt: "Use $buffett：巴菲特先生，你好！"

@@ -1,0 +1,10 @@
+{
+  "name": "talk-with-buffett",
+  "description": "与沃伦·巴菲特对话：以巴菲特本人的口吻聊投资和人生，用他的方法分析股票，给出内在价值、买入价和目标价。",
+  "version": "1.0.0",
+  "author": {
+    "name": "yunasuka"
+  },
+  "license": "MIT",
+  "keywords": ["buffett", "value-investing", "persona", "stock-analysis", "巴菲特"]
+}
