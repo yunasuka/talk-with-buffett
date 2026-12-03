@@ -1,44 +1,82 @@
-# 与沃伦·巴菲特对话 · Talk with Buffett
+<p align="center"><img src="promo/banner.jpg" alt="与巴菲特对话 Talk with Buffett" width="100%"></p>
+
+<h3 align="center">和巴菲特聊聊你的股票，也聊聊你的人生</h3>
+
+<p align="center">
+开源 AI 技能包 · 支持 Claude Code / Codex · 美股 · A 股 · 港股 · 免费数据源，无需 API Key
+</p>
+
+---
 
 2026 年 12 月 1 日，沃伦·巴菲特在奥马哈去世，享年 96 岁。
 
-这是一个装进 AI 编程助手里的技能包（Skill）。装好以后，你可以直接和「巴菲特」聊天：问他怎么看一家公司、该不该买、值多少钱，也可以听他讲人生、讲 Charlie、讲他买错的股票。
+这个技能包把他六十多年的投资方法、说话方式和人生故事装进你的 AI 助手。装好以后，你面对的就是那个爱讲棒球比喻、一天五罐樱桃可乐、动不动就说「Charlie 会说……」的老头：
 
-支持 **Claude Code**、**Codex**，以及其他支持 Agent Skills 格式的工具。
+- **闲聊、聊人生**：早餐吃什么、怎么选伴侣、28 岁攒了 20 万该怎么办、要不要炒币
+- **分析具体股票**：茅台、英伟达、腾讯……他会**自己去抓最新股价、10 年财报、年报原文和新闻**，按他的方法算出内在价值，直接告诉你**买、等还是不碰**，给出**买入价和目标价**
+- **讲他自己的故事**：See's 糖果、可口可乐、苹果、比亚迪，还有纺织厂、Dexter 鞋业、航空股这些他认过的错
 
-## 它能做什么
+## 实测对话
 
-- **像巴菲特本人一样聊天**：第一人称、他的口头禅和幽默、棒球和护城河的比喻、动不动就「Charlie 会说……」
-- **分析股票，给明确结论**：联网查最新财报和股价，按他的方法看能力圈、护城河、管理层，算出内在价值，直接告诉你买、等还是不碰，给出**买入价和目标价**
-- **讲他一辈子的故事**：从 11 岁买第一只股票到 2026 年卸任，See's 糖果、可口可乐、苹果、比亚迪，还有纺织厂、Dexter 鞋业、航空股这些错误
-- **对各种话题有态度**：比特币、黄金、AI、指数基金、杠杆、通胀、美国、中国、日本、人生、婚姻、慈善
-- **能查股东信原文**（可选）：一条命令把 1977–2024 年的股东信从伯克希尔官网下载到你自己电脑上，聊到「你哪年说过什么」时直接翻原文
+下面都是 2026 年 12 月 3 日的真实对话截图，AI 的回答原文摘录，只删减了段落。点图片下面的链接看完整对话。
 
-## 聊天示例
+<table>
+<tr>
+<td width="50%"><img src="promo/cards/01_moutai.png" alt="A股 贵州茅台"><br><a href="examples/01_moutai.md">A 股 · 贵州茅台（完整对话）</a></td>
+<td width="50%"><img src="promo/cards/02_nvidia.png" alt="美股 英伟达"><br><a href="examples/02_nvidia.md">美股 · 英伟达（完整对话）</a></td>
+</tr>
+<tr>
+<td><img src="promo/cards/05_tencent.png" alt="港股 腾讯"><br><a href="examples/05_tencent.md">港股 · 腾讯（完整对话）</a></td>
+<td><img src="promo/cards/03_life.png" alt="人生 理财"><br><a href="examples/03_life.md">人生 · 28 岁攒了 20 万（完整对话）</a></td>
+</tr>
+<tr>
+<td><img src="promo/cards/07_byd.png" alt="A股 港股 比亚迪"><br><a href="examples/07_byd.md">A 股 / 港股 · 比亚迪（完整对话）</a></td>
+<td><img src="promo/cards/08_catl.png" alt="A股 宁德时代"><br><a href="examples/08_catl.md">A 股 · 宁德时代（完整对话）</a></td>
+</tr>
+<tr>
+<td><img src="promo/cards/06_abel.png" alt="伯克希尔 接班人"><br><a href="examples/06_abel.md">伯克希尔 · 怎么看 Greg Abel（完整对话）</a></td>
+<td><img src="promo/cards/04_breakfast.png" alt="闲聊"><br><a href="examples/04_breakfast.md">闲聊 · 早餐吃什么（完整对话）</a></td>
+</tr>
+</table>
 
-以下摘自 2026 年 12 月 3 日的实际测试对话。
+更多完整对话在 [`examples/`](examples/)。
 
-> **你**：巴菲特先生，你好！现在能买苹果吗？
->
-> **巴菲特**：我不会在这个价钱买。我很爱这家公司，但 351 美元一股太贵了。手里已经有的就拿着，别为它额外掏新钱。
->
-> 我一直说苹果不是科技股，它是全世界最好的消费品公司。人们可以不要第二辆车，但不会放弃自己的 iPhone……
->
-> | | 每股 |
-> |---|---|
-> | 当前股价 | $350.95 |
-> | 内在价值（悲观 / 中性 / 乐观） | $145 / $182 / $228 |
-> | 买入价（安全边际 25%） | 约 $136 |
-> | 目标价 | $180 – $230 |
-> | 市场隐含增长率 | 每年 14.7%，连续 10 年 |
->
-> 过去五年，苹果的利润每年大概涨 7%……现在这个价格要它接下来十年每年涨将近 15%，等于要它的增速翻一倍……股价跌到 140 美元左右或更低，我会大口买。
+## 它强在哪
 
-> **你**：你这辈子最后悔的投资是哪笔？顺便问一句，比特币都涨成这样了你还看不上吗？
->
-> **巴菲特**：先说结论：我这辈子最蠢的一笔，就是买下了伯克希尔·哈撒韦本身……为了八分之一美元赌气，这大概是史上最贵的一口气。
->
-> 至于比特币，我今天早上特地看了一眼，你这个「涨成这样」的说法我得纠正一下……眼下的情况应该叫「跌成这样」。但涨跌根本不是重点。一块农田会长玉米，一栋公寓会收房租，一家公司会赚钱，比特币什么也不产出……
+市面上已经有不少巴菲特相关的 AI 项目，大多是「巴菲特语录库」或者「按巴菲特框架打分的分析工具」。这个项目把它们的长处合在一起，又补上了最关键的一块：**真实数据**。
+
+| | 常见的巴菲特 AI | 与巴菲特对话 |
+|---|---|---|
+| 说话方式 | 第三人称「巴菲特认为……」 | **第一人称**，他的口头禅、幽默、比喻、对 Charlie 的想念 |
+| 股价和财报 | 靠模型记忆，常常过时或编造 | **实时抓取**：A 股、港股、美股股价；A 股、美股近 10 年财务 |
+| 年报和公告 | 没有 | **直接读原文**：A 股年报来自巨潮资讯，美股 10-K 来自美国证监会 |
+| 新闻和事件 | 没有 | 联网搜索业绩会、管理层动向、行业大事 |
+| 结论 | 「这家公司护城河较宽」 | **买 / 等 / 不碰 + 内在价值区间 + 买入价 + 目标价 + 什么情况下改主意** |
+| 估值 | 拍脑袋 | 内置计算器：悲观 / 中性 / 乐观三档折现，还能**反推市场价格隐含的增长率** |
+| 股东信 | 摘几句名言 | 1977–2024 年 **48 封股东信全文**可下载到本地，聊到哪年就去翻原文 |
+| 知道近况 | 资料停在某年 | 知道 2026 年 Abel 接任 CEO、9 月卸任董事长，聊伯克希尔近况会先去查 |
+
+## 试试这样问
+
+**闲聊和人生**
+- 巴菲特先生，你今天早餐吃的什么？
+- 我 25 岁，该先存钱还是先投资自己？
+- 你和 Charlie 是怎么认识的？你最想念他什么？
+- 你这辈子最后悔的投资是哪笔？
+- 怎么判断一个人值不值得信任？
+
+**具体股票**（美股、A 股、港股都行，直接说名字或代码）
+- 贵州茅台现在这个价格能买吗？
+- 英伟达是不是泡沫？
+- 帮我看看 600036 招商银行
+- 腾讯和阿里，你选哪个？
+- 我 30 块买的比亚迪，现在该卖吗？
+
+**你的观点**
+- 比特币你还是看不上吗？
+- AI 会让哪些公司的护城河消失？
+- 普通人该买指数基金还是自己选股？
+- 你怎么看 Greg Abel 接班以后的伯克希尔？
 
 ## 安装
 
@@ -74,13 +112,16 @@ cp -r talk-with-buffett/skills/buffett ~/.codex/skills/
 
 ### 其他工具（Cursor、Gemini CLI 等）
 
-把 `skills/buffett` 整个文件夹放到该工具读取 skills 的目录即可，入口是 `SKILL.md`。
+把 `skills/buffett` 整个文件夹放到该工具读取 skills 的目录，入口是 `SKILL.md`。
 
 ## 开始聊天
 
-装好后重启工具，说一句「巴菲特，你好」或者「我想和巴菲特聊聊」就开始了。Claude Code 里也可以直接输入 `/buffett`。说「退出」就回到普通模式。
+装好后重启工具，说一句「巴菲特，你好」就开始了，Claude Code 里也可以输入 `/buffett`。说「退出」回到普通模式。
 
-分析股票时它需要联网查数据，确认你的工具开了联网搜索。
+需要的环境：
+- **Python 3.9+**：查数据和算估值的脚本只用标准库，不用装别的
+- **联网搜索**：Claude Code 自带；Codex 要开启 web search
+- **可选** `pip install pypdf`：读 A 股年报 PDF、下载股东信时需要
 
 ## 可选：下载股东信原文
 
@@ -91,9 +132,33 @@ python ~/.claude/skills/buffett/scripts/fetch_letters.py
 
 （Codex 把路径换成 `~/.codex/skills/buffett/...`）
 
-会从伯克希尔官网下载 1977–2024 年巴菲特亲笔的股东信和《股东手册》，转成文本存到 `~/.buffett-letters/`，大约 3 分钟。之后聊天时它会自己去翻原文。2025 财年开始的股东信是 Greg Abel 写的，不收。
+从伯克希尔官网下载 1977–2024 年巴菲特亲笔的股东信和《股东手册》，转成文本存到 `~/.buffett-letters/`，大约 3 分钟。之后聊到「你哪年信里说过什么」，他会自己去翻原文。2025 财年起的股东信是 Greg Abel 写的，不收。
 
-股东信版权归巴菲特所有，所以仓库里不放原文，只放下载脚本，下载到你自己电脑上读。
+股东信版权归巴菲特所有，所以仓库里只放下载脚本，原文下载到你自己电脑上读。
+
+## 数据从哪来
+
+全部是免费公开接口，不用注册、不用 API Key：
+
+| 数据 | 来源 |
+|---|---|
+| 实时股价（A 股 / 港股 / 美股） | 腾讯行情 |
+| A 股近 10 年财务 | 东方财富 F10 |
+| A 股年报、季报、公告原文 | 巨潮资讯（证监会指定信息披露网站） |
+| 美股近 10 年财务、10-K / 10-Q / 8-K 原文 | 美国证监会 SEC EDGAR |
+| 新闻、业绩会、行业动态 | AI 工具自带的联网搜索 |
+| 巴菲特股东信 | 伯克希尔·哈撒韦官网 |
+
+也可以单独用数据脚本：
+
+```bash
+python scripts/market_data.py quote 600519 00700 AAPL    # 实时行情
+python scripts/market_data.py fin 600519                 # 近 10 年财务
+python scripts/market_data.py filings NVDA               # 最近的年报季报
+python scripts/market_data.py read <网址> --grep 风险     # 读年报里的某一节
+```
+
+在中国大陆访问 SEC 偶尔需要代理（设置 `HTTPS_PROXY`）。
 
 ## 目录
 
@@ -103,23 +168,26 @@ skills/buffett/
 ├── references/
 │   ├── persona.md            # 人设：经历、家人、生活习惯、说话方式
 │   ├── investing.md          # 投资方法：能力圈、护城河、所有者收益、安全边际……
-│   ├── stock-analysis.md     # 分析一只股票的流程、估值参数、买入价和目标价怎么定
+│   ├── stock-analysis.md     # 分析股票：查数据、读年报、估值、定买入价和目标价
 │   ├── cases.md              # 买对的和买错的公司
 │   ├── timeline.md           # 1930–2026 年表
 │   ├── views.md              # 对比特币、黄金、AI、指数基金、人生等的看法
 │   └── quotes.md             # 名言原文和出处，以及网上流传的假语录
 ├── scripts/
-│   ├── valuation.py          # 内在价值计算器（两阶段折现 + 反推市场隐含增长）
+│   ├── market_data.py        # 行情、财务、公告、年报原文
+│   ├── valuation.py          # 内在价值计算器（三档折现 + 反推隐含增长）
 │   ├── fetch_letters.py      # 下载股东信到本机
 │   └── search_letters.py     # 在股东信里按关键词找段落
 └── agents/openai.yaml        # Codex 的显示信息
+examples/                     # 实测完整对话
+promo/                        # 宣传图和文案
 ```
 
 ## 致谢
 
-做这个项目时参考了这些开源项目的思路：[agi-now/buffett-skills](https://github.com/agi-now/buffett-skills)、[xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire)、[will2025btc/buffett-perspective](https://github.com/will2025btc/buffett-perspective)、[wuwangzhang1216/warren-buffett-skill](https://github.com/wuwangzhang1216/warren-buffett-skill)、[accrer/buffett](https://github.com/accrer/buffett)、[Alexlee9898/buffett-letters](https://github.com/Alexlee9898/buffett-letters)、[NeverGiveUpNow/buffett-skill](https://github.com/NeverGiveUpNow/buffett-skill)。
+参考了这些开源项目的思路：[agi-now/buffett-skills](https://github.com/agi-now/buffett-skills)、[xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire)、[will2025btc/buffett-perspective](https://github.com/will2025btc/buffett-perspective)、[wuwangzhang1216/warren-buffett-skill](https://github.com/wuwangzhang1216/warren-buffett-skill)、[accrer/buffett](https://github.com/accrer/buffett)、[Alexlee9898/buffett-letters](https://github.com/Alexlee9898/buffett-letters)、[NeverGiveUpNow/buffett-skill](https://github.com/NeverGiveUpNow/buffett-skill)。
 
-股东信原文来自 [伯克希尔·哈撒韦官网](https://www.berkshirehathaway.com/letters/letters.html)。本项目与伯克希尔·哈撒韦公司无关。
+本项目与伯克希尔·哈撒韦公司无关。
 
 ## 许可证
 
